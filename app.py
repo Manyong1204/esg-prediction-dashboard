@@ -1044,15 +1044,13 @@ with tab_pred:
                     )
 
                     with st.expander(f"📝 {model_choice} 상세 분석 Waterfall", expanded=True):
-                        import platform
                         plt.rcParams['axes.unicode_minus'] = False 
-                        font_name = "Malgun Gothic" if platform.system() == "Windows" else "NanumGothic"
-                        plt.rc('font', family=[font_name, "DejaVu Sans"])
 
                         total_features = len(new_values)
+                        # Render Korean in the browser without requiring a server-side font.
+                        st.markdown(f"#### {curr_grade} 등급 판정 핵심 요인 (변수 {total_features}개)")
                         fig, ax = plt.subplots(figsize=(10, 0.6 * total_features + 2))
                         shap.plots.waterfall(exp, show=False, max_display=total_features)
-                        plt.title(f"{curr_grade} 등급 판정 핵심 요인 (변수 {total_features}개)", fontsize=15, pad=30)
                         st.pyplot(fig)
                         plt.close(fig)
 
