@@ -4,6 +4,8 @@
 
 본 프로젝트는 ESG 등급 예측 문제를 회귀와 분류 관점에서 비교 분석하고, 최종적으로 XGBoost 기반 다중분류 모델을 활용하여 기업별 ESG 등급 예측 및 개선 전략을 제안하는 것을 목표로 합니다.
 
+이 대시보드는 [Create_ESG_Grade_Prediction_Model](https://github.com/Manyong1204/Create_ESG_Grade_Prediction_Model) 저장소의 ESG 등급 예측 모델링 프로젝트를 기반으로 제작되었습니다.
+
 <br>
 
 ## Demo
