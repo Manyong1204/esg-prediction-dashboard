@@ -128,10 +128,9 @@ st.set_page_config(
 
 st.markdown("""
     <style>
-    .stApp { background-color: #FFFFFF; color: #000000; }
     h1, h2, h3, h4, h5, h6 { color: #4B0082 !important; font-family: 'Helvetica Neue', sans-serif; }
     .home-title { text-align: center; color: #4B0082; font-size: 3.5rem; font-weight: 800; margin-top: 50px; }
-    .home-subtitle { text-align: center; color: #DAA520; font-size: 1.8rem; font-weight: 500; margin-bottom: 20px; }
+    .home-subtitle { text-align: center; color: #85620A; font-size: 1.8rem; font-weight: 500; margin-bottom: 20px; }
     .team-names { text-align: center; color: #333333; font-size: 1.2rem; margin-top: 10px; margin-bottom: 50px; }
     .info-box { padding: 20px; background-color: #f8f9fa; border-left: 5px solid #4B0082; border-radius: 5px; margin-bottom: 20px; }
     .warning-box { padding: 20px; background-color: #fff3cd; border-left: 5px solid #ffc107; border-radius: 5px; margin-bottom: 20px; }
